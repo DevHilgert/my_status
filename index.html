@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Status | Grimório do GitHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="rpg-wrapper">
+        <header class="character-card">
+            <div class="character-card__frame">
+                <div class="portrait-container">
+                    <img class="profile-avatar" id="avatar" src="https://via.placeholder.com/180x180" alt="Retrato do Personagem">
+                    <div class="portrait-glow"></div>
+                </div>
+
+                <h1 class="profile-name" id="name">Carregando...</h1>
+                <h2 class="profile-username" id="username">@carregando</h2>
+                
+                <div class="divider"></div>
+
+                <h3 class="panel-title">Atributos do Sistema</h3>
+                <ul class="numbers">
+                    <li class="numbers-item">
+                        <span class="stat-label">Artefatos</span>
+                        <h4 id="repos">0</h4>
+                        <span class="stat-sub">Repositórios</span>
+                    </li>
+                    <li class="numbers-item">
+                        <span class="stat-label">Aliados</span>
+                        <h4 id="followers">0</h4>
+                        <span class="stat-sub">Seguidores</span>
+                    </li>
+                    <li class="numbers-item">
+                        <span class="stat-label">Guildas</span>
+                        <h4 id="following">0</h4>
+                        <span class="stat-sub">Seguindo</span>
+                    </li>
+                </ul>
+
+                <a href="#" class="profile-link" id="link" target="_blank">Explorar Arsenal</a>
+            </div>
+        </header>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
